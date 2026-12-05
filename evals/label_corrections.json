@@ -1,0 +1,26 @@
+{
+  "_note": "Corrections applied on top of conversations.jsonl (which is left untouched). Every eval report shows scores on BOTH the original and the corrected labels. Each entry was raised by `python -m evals.audit_labels` and then confirmed by reading the KB.",
+  "corrections": {
+    "c009": {
+      "set": {"expected_lead_fields.phone": null},
+      "why": "7781920334 is introduced as an 'Order id' and fails the tenant's own phone rule (Nepali mobiles start 97/98, landlines 01). Labelling it a phone rewards exactly the false positive the task says is worst. The item stays kb_answerable=false (account-specific)."
+    },
+    "c030": {
+      "set": {"kb_answerable": false, "reference_answer": null},
+      "why": "Asks how many days remain on membership PF-20481. No KB document can answer that (kb_doc_ids is empty) and the reference answer '42 days remaining' is invented. Scoring it as answerable would reward hallucination. It is account-specific, like c009 and c032."
+    },
+    "c041": {
+      "set": {"reference_answer": "Monthly: Basic NPR 3,500, Plus NPR 5,200, Premium NPR 8,500. Registration fee NPR 1,000 one time, waived on 12-month plans."},
+      "why": "Reference says Plus is NPR 4,500. Both 04-membership-pricing.md and 05-mulya-suchi-ne.md say 5,200 (as do the c001/c021/c056 references). 4,500 is 3,500 + 1,000, which is why a loose arithmetic check misses it and the strict check catches it."
+    },
+    "c059": {
+      "set": {"reference_answer": "Dashain ma sabai branch pahilo din matra banda huncha (KB le Ghatasthapana normal din ho pani bhanchha). Aru public holiday ma Sunday ko samaya anusar khulchha."},
+      "why": "Reference says all five days of Dashain are closed. 03-opening-hours.md says branches close only on the first day of Dashain (plus Laxmi Puja and Nepali New Year) and run Sunday hours on other public holidays. Note the KB is itself ambiguous here: it says 'the first day of Dashain (Ghatasthapana is a normal day)', but Ghatasthapana is conventionally the first day. That is a question for the tenant, not something the bot should resolve."
+    }
+  },
+  "noted_not_changed": {
+    "c016": "Reference cites the NPR 1,000 registration fee but kb_doc_ids omits 04-membership-pricing.md, where the amount lives. Gold doc list is incomplete; does not change scoring of replies.",
+    "kb_contact_hours": "business_profile.json says escalation hours are Sun-Fri 09:00-18:00; kb/25-contact.md says the landline is Monday to Friday 09:00-18:00. Deterministic templates therefore quote the email and WhatsApp channels, not hours.",
+    "landline_length": "README says normalise phones to 10 digits, but the tenant's own rule allows Kathmandu landlines (01 + 7 digits = 9 digits). The extractor accepts both; no item in the set contains a landline lead."
+  }
+}
