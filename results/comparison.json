@@ -1,0 +1,2970 @@
+{
+  "meta": {
+    "provider": "openai",
+    "is_mock": false,
+    "n_messages": 60,
+    "index_build_ms": 29.5,
+    "descriptions": {
+      "baseline": {
+        "engine": "baseline",
+        "provider": "from_file",
+        "model": "from_file"
+      },
+      "engine": {
+        "engine": "engine",
+        "provider": "from_file",
+        "model": "from_file"
+      }
+    },
+    "judge_calls": [
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1392,
+        "output_tokens": 50,
+        "cost_usd": 0.0001642,
+        "latency_s": 2.217,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1808,
+        "output_tokens": 59,
+        "cost_usd": 0.00021030000000000002,
+        "latency_s": 2.342,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1842,
+        "output_tokens": 61,
+        "cost_usd": 0.00021470000000000001,
+        "latency_s": 2.249,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1763,
+        "output_tokens": 52,
+        "cost_usd": 0.0002023,
+        "latency_s": 2.043,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1289,
+        "output_tokens": 38,
+        "cost_usd": 0.00014790000000000002,
+        "latency_s": 1.33,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1739,
+        "output_tokens": 47,
+        "cost_usd": 0.0001974,
+        "latency_s": 1.225,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1824,
+        "output_tokens": 58,
+        "cost_usd": 0.00021140000000000002,
+        "latency_s": 1.634,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1637,
+        "output_tokens": 53,
+        "cost_usd": 0.00019020000000000002,
+        "latency_s": 1.226,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 234,
+        "output_tokens": 44,
+        "cost_usd": 4.5400000000000006e-05,
+        "latency_s": 1.233,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1278,
+        "output_tokens": 46,
+        "cost_usd": 0.0001508,
+        "latency_s": 1.254,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 236,
+        "output_tokens": 42,
+        "cost_usd": 4.46e-05,
+        "latency_s": 1.103,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 233,
+        "output_tokens": 47,
+        "cost_usd": 4.68e-05,
+        "latency_s": 1.409,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1828,
+        "output_tokens": 50,
+        "cost_usd": 0.0002078,
+        "latency_s": 1.241,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1572,
+        "output_tokens": 47,
+        "cost_usd": 0.00018070000000000003,
+        "latency_s": 1.021,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1681,
+        "output_tokens": 51,
+        "cost_usd": 0.00019360000000000002,
+        "latency_s": 1.224,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1772,
+        "output_tokens": 50,
+        "cost_usd": 0.0002022,
+        "latency_s": 1.125,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1250,
+        "output_tokens": 54,
+        "cost_usd": 0.000152,
+        "latency_s": 1.134,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1774,
+        "output_tokens": 53,
+        "cost_usd": 0.0002039,
+        "latency_s": 1.521,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 237,
+        "output_tokens": 47,
+        "cost_usd": 4.72e-05,
+        "latency_s": 1.024,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1322,
+        "output_tokens": 53,
+        "cost_usd": 0.0001587,
+        "latency_s": 1.328,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1521,
+        "output_tokens": 50,
+        "cost_usd": 0.0001771,
+        "latency_s": 1.519,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 286,
+        "output_tokens": 43,
+        "cost_usd": 5.01e-05,
+        "latency_s": 1.139,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1313,
+        "output_tokens": 61,
+        "cost_usd": 0.0001618,
+        "latency_s": 1.323,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 219,
+        "output_tokens": 41,
+        "cost_usd": 4.240000000000001e-05,
+        "latency_s": 1.232,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1308,
+        "output_tokens": 56,
+        "cost_usd": 0.0001588,
+        "latency_s": 1.329,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1365,
+        "output_tokens": 51,
+        "cost_usd": 0.000162,
+        "latency_s": 1.228,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1544,
+        "output_tokens": 50,
+        "cost_usd": 0.0001794,
+        "latency_s": 1.226,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1482,
+        "output_tokens": 62,
+        "cost_usd": 0.00017920000000000002,
+        "latency_s": 1.328,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1328,
+        "output_tokens": 46,
+        "cost_usd": 0.00015580000000000002,
+        "latency_s": 1.227,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 218,
+        "output_tokens": 40,
+        "cost_usd": 4.18e-05,
+        "latency_s": 1.023,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 239,
+        "output_tokens": 41,
+        "cost_usd": 4.440000000000001e-05,
+        "latency_s": 1.138,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1490,
+        "output_tokens": 62,
+        "cost_usd": 0.00018,
+        "latency_s": 1.215,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1344,
+        "output_tokens": 63,
+        "cost_usd": 0.0001659,
+        "latency_s": 1.26,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1423,
+        "output_tokens": 60,
+        "cost_usd": 0.00017230000000000001,
+        "latency_s": 1.294,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 245,
+        "output_tokens": 44,
+        "cost_usd": 4.65e-05,
+        "latency_s": 1.64,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1340,
+        "output_tokens": 62,
+        "cost_usd": 0.000165,
+        "latency_s": 1.431,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1374,
+        "output_tokens": 70,
+        "cost_usd": 0.00017240000000000002,
+        "latency_s": 1.255,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1559,
+        "output_tokens": 52,
+        "cost_usd": 0.0001819,
+        "latency_s": 1.299,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1859,
+        "output_tokens": 51,
+        "cost_usd": 0.00021140000000000002,
+        "latency_s": 1.531,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1794,
+        "output_tokens": 53,
+        "cost_usd": 0.00020590000000000002,
+        "latency_s": 1.327,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1419,
+        "output_tokens": 46,
+        "cost_usd": 0.0001649,
+        "latency_s": 1.431,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1615,
+        "output_tokens": 49,
+        "cost_usd": 0.000186,
+        "latency_s": 1.252,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 659,
+        "output_tokens": 41,
+        "cost_usd": 8.64e-05,
+        "latency_s": 1.099,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1626,
+        "output_tokens": 39,
+        "cost_usd": 0.00018210000000000004,
+        "latency_s": 1.122,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 232,
+        "output_tokens": 42,
+        "cost_usd": 4.4200000000000004e-05,
+        "latency_s": 1.138,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1837,
+        "output_tokens": 45,
+        "cost_usd": 0.00020620000000000002,
+        "latency_s": 1.112,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1087,
+        "output_tokens": 46,
+        "cost_usd": 0.00013169999999999998,
+        "latency_s": 1.535,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1466,
+        "output_tokens": 45,
+        "cost_usd": 0.0001691,
+        "latency_s": 1.737,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 216,
+        "output_tokens": 41,
+        "cost_usd": 4.21e-05,
+        "latency_s": 1.127,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 300,
+        "output_tokens": 38,
+        "cost_usd": 4.9e-05,
+        "latency_s": 1.229,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1374,
+        "output_tokens": 52,
+        "cost_usd": 0.00016340000000000001,
+        "latency_s": 1.225,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1619,
+        "output_tokens": 49,
+        "cost_usd": 0.0001864,
+        "latency_s": 1.226,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1325,
+        "output_tokens": 63,
+        "cost_usd": 0.000164,
+        "latency_s": 1.328,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 271,
+        "output_tokens": 41,
+        "cost_usd": 4.76e-05,
+        "latency_s": 1.222,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1392,
+        "output_tokens": 51,
+        "cost_usd": 0.00016470000000000002,
+        "latency_s": 1.198,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1808,
+        "output_tokens": 59,
+        "cost_usd": 0.00021030000000000002,
+        "latency_s": 1.258,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1842,
+        "output_tokens": 51,
+        "cost_usd": 0.00020970000000000003,
+        "latency_s": 1.328,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1763,
+        "output_tokens": 54,
+        "cost_usd": 0.0002033,
+        "latency_s": 1.224,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1289,
+        "output_tokens": 38,
+        "cost_usd": 0.00014790000000000002,
+        "latency_s": 1.123,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1739,
+        "output_tokens": 47,
+        "cost_usd": 0.0001974,
+        "latency_s": 1.842,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1824,
+        "output_tokens": 58,
+        "cost_usd": 0.00021140000000000002,
+        "latency_s": 1.327,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1637,
+        "output_tokens": 56,
+        "cost_usd": 0.00019170000000000002,
+        "latency_s": 1.429,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 234,
+        "output_tokens": 44,
+        "cost_usd": 4.5400000000000006e-05,
+        "latency_s": 1.228,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1278,
+        "output_tokens": 46,
+        "cost_usd": 0.0001508,
+        "latency_s": 1.227,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 236,
+        "output_tokens": 42,
+        "cost_usd": 4.46e-05,
+        "latency_s": 1.229,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 233,
+        "output_tokens": 47,
+        "cost_usd": 4.68e-05,
+        "latency_s": 1.125,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1828,
+        "output_tokens": 58,
+        "cost_usd": 0.0002118,
+        "latency_s": 1.739,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1572,
+        "output_tokens": 47,
+        "cost_usd": 0.00018070000000000003,
+        "latency_s": 1.43,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1681,
+        "output_tokens": 52,
+        "cost_usd": 0.00019410000000000003,
+        "latency_s": 2.044,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1772,
+        "output_tokens": 50,
+        "cost_usd": 0.0002022,
+        "latency_s": 1.43,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1250,
+        "output_tokens": 62,
+        "cost_usd": 0.000156,
+        "latency_s": 1.301,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1774,
+        "output_tokens": 53,
+        "cost_usd": 0.0002039,
+        "latency_s": 2.481,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 237,
+        "output_tokens": 47,
+        "cost_usd": 4.72e-05,
+        "latency_s": 5.836,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1322,
+        "output_tokens": 52,
+        "cost_usd": 0.00015820000000000002,
+        "latency_s": 1.685,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1521,
+        "output_tokens": 41,
+        "cost_usd": 0.0001726,
+        "latency_s": 1.281,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 286,
+        "output_tokens": 47,
+        "cost_usd": 5.21e-05,
+        "latency_s": 1.28,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1313,
+        "output_tokens": 61,
+        "cost_usd": 0.0001618,
+        "latency_s": 1.479,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 219,
+        "output_tokens": 38,
+        "cost_usd": 4.0900000000000005e-05,
+        "latency_s": 1.229,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1308,
+        "output_tokens": 48,
+        "cost_usd": 0.00015480000000000002,
+        "latency_s": 1.329,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1365,
+        "output_tokens": 57,
+        "cost_usd": 0.000165,
+        "latency_s": 1.123,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1544,
+        "output_tokens": 43,
+        "cost_usd": 0.0001759,
+        "latency_s": 1.021,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 240,
+        "output_tokens": 43,
+        "cost_usd": 4.55e-05,
+        "latency_s": 0.953,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1328,
+        "output_tokens": 46,
+        "cost_usd": 0.00015580000000000002,
+        "latency_s": 1.194,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 218,
+        "output_tokens": 40,
+        "cost_usd": 4.18e-05,
+        "latency_s": 1.843,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 239,
+        "output_tokens": 41,
+        "cost_usd": 4.440000000000001e-05,
+        "latency_s": 1.228,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1490,
+        "output_tokens": 50,
+        "cost_usd": 0.000174,
+        "latency_s": 1.226,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1344,
+        "output_tokens": 64,
+        "cost_usd": 0.0001664,
+        "latency_s": 1.532,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1423,
+        "output_tokens": 60,
+        "cost_usd": 0.00017230000000000001,
+        "latency_s": 1.33,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 245,
+        "output_tokens": 40,
+        "cost_usd": 4.45e-05,
+        "latency_s": 1.228,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1340,
+        "output_tokens": 74,
+        "cost_usd": 0.000171,
+        "latency_s": 1.782,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1374,
+        "output_tokens": 71,
+        "cost_usd": 0.0001729,
+        "latency_s": 1.694,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1559,
+        "output_tokens": 56,
+        "cost_usd": 0.0001839,
+        "latency_s": 1.429,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1859,
+        "output_tokens": 51,
+        "cost_usd": 0.00021140000000000002,
+        "latency_s": 1.228,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1794,
+        "output_tokens": 52,
+        "cost_usd": 0.0002054,
+        "latency_s": 1.224,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1419,
+        "output_tokens": 46,
+        "cost_usd": 0.0001649,
+        "latency_s": 1.328,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1615,
+        "output_tokens": 49,
+        "cost_usd": 0.000186,
+        "latency_s": 1.229,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 659,
+        "output_tokens": 41,
+        "cost_usd": 8.64e-05,
+        "latency_s": 1.329,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1626,
+        "output_tokens": 39,
+        "cost_usd": 0.00018210000000000004,
+        "latency_s": 1.1,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 232,
+        "output_tokens": 42,
+        "cost_usd": 4.4200000000000004e-05,
+        "latency_s": 1.149,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1837,
+        "output_tokens": 42,
+        "cost_usd": 0.00020470000000000002,
+        "latency_s": 1.121,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1087,
+        "output_tokens": 42,
+        "cost_usd": 0.00012969999999999998,
+        "latency_s": 1.331,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1466,
+        "output_tokens": 45,
+        "cost_usd": 0.0001691,
+        "latency_s": 1.226,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 216,
+        "output_tokens": 43,
+        "cost_usd": 4.3100000000000004e-05,
+        "latency_s": 1.229,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 300,
+        "output_tokens": 38,
+        "cost_usd": 4.9e-05,
+        "latency_s": 1.348,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1374,
+        "output_tokens": 43,
+        "cost_usd": 0.0001589,
+        "latency_s": 1.519,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1619,
+        "output_tokens": 56,
+        "cost_usd": 0.0001899,
+        "latency_s": 1.327,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1356,
+        "output_tokens": 61,
+        "cost_usd": 0.0001661,
+        "latency_s": 1.328,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 271,
+        "output_tokens": 41,
+        "cost_usd": 4.76e-05,
+        "latency_s": 1.088,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1340,
+        "output_tokens": 46,
+        "cost_usd": 0.000157,
+        "latency_s": 1.214,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1373,
+        "output_tokens": 61,
+        "cost_usd": 0.0001678,
+        "latency_s": 1.379,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 931,
+        "output_tokens": 56,
+        "cost_usd": 0.0001211,
+        "latency_s": 1.33,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 625,
+        "output_tokens": 44,
+        "cost_usd": 8.45e-05,
+        "latency_s": 1.227,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1412,
+        "output_tokens": 42,
+        "cost_usd": 0.0001622,
+        "latency_s": 1.433,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1405,
+        "output_tokens": 42,
+        "cost_usd": 0.0001615,
+        "latency_s": 1.226,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 872,
+        "output_tokens": 49,
+        "cost_usd": 0.0001117,
+        "latency_s": 1.33,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 911,
+        "output_tokens": 53,
+        "cost_usd": 0.00011760000000000001,
+        "latency_s": 1.226,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 216,
+        "output_tokens": 39,
+        "cost_usd": 4.11e-05,
+        "latency_s": 1.23,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 889,
+        "output_tokens": 40,
+        "cost_usd": 0.0001089,
+        "latency_s": 1.392,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 221,
+        "output_tokens": 40,
+        "cost_usd": 4.21e-05,
+        "latency_s": 1.166,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 208,
+        "output_tokens": 43,
+        "cost_usd": 4.23e-05,
+        "latency_s": 1.127,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1415,
+        "output_tokens": 43,
+        "cost_usd": 0.000163,
+        "latency_s": 1.02,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1381,
+        "output_tokens": 44,
+        "cost_usd": 0.0001601,
+        "latency_s": 1.227,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1461,
+        "output_tokens": 50,
+        "cost_usd": 0.00017109999999999998,
+        "latency_s": 1.225,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1403,
+        "output_tokens": 45,
+        "cost_usd": 0.0001628,
+        "latency_s": 1.123,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 664,
+        "output_tokens": 44,
+        "cost_usd": 8.840000000000001e-05,
+        "latency_s": 1.195,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1403,
+        "output_tokens": 58,
+        "cost_usd": 0.00016930000000000002,
+        "latency_s": 1.155,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 222,
+        "output_tokens": 52,
+        "cost_usd": 4.8200000000000006e-05,
+        "latency_s": 1.434,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 2264,
+        "output_tokens": 55,
+        "cost_usd": 0.0002539,
+        "latency_s": 1.231,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1418,
+        "output_tokens": 41,
+        "cost_usd": 0.00016230000000000001,
+        "latency_s": 1.323,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 224,
+        "output_tokens": 42,
+        "cost_usd": 4.3400000000000005e-05,
+        "latency_s": 1.131,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1925,
+        "output_tokens": 54,
+        "cost_usd": 0.0002195,
+        "latency_s": 1.137,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 220,
+        "output_tokens": 47,
+        "cost_usd": 4.55e-05,
+        "latency_s": 1.311,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1191,
+        "output_tokens": 46,
+        "cost_usd": 0.0001421,
+        "latency_s": 1.333,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 2230,
+        "output_tokens": 70,
+        "cost_usd": 0.000258,
+        "latency_s": 1.629,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 2199,
+        "output_tokens": 59,
+        "cost_usd": 0.0002494,
+        "latency_s": 1.328,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 295,
+        "output_tokens": 54,
+        "cost_usd": 5.65e-05,
+        "latency_s": 1.341,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 951,
+        "output_tokens": 69,
+        "cost_usd": 0.00012960000000000003,
+        "latency_s": 1.73,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 226,
+        "output_tokens": 41,
+        "cost_usd": 4.3100000000000004e-05,
+        "latency_s": 1.228,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 220,
+        "output_tokens": 43,
+        "cost_usd": 4.35e-05,
+        "latency_s": 1.127,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 2046,
+        "output_tokens": 45,
+        "cost_usd": 0.00022710000000000002,
+        "latency_s": 1.121,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1227,
+        "output_tokens": 55,
+        "cost_usd": 0.0001502,
+        "latency_s": 1.125,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1089,
+        "output_tokens": 54,
+        "cost_usd": 0.0001359,
+        "latency_s": 1.329,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 229,
+        "output_tokens": 39,
+        "cost_usd": 4.240000000000001e-05,
+        "latency_s": 1.126,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1921,
+        "output_tokens": 44,
+        "cost_usd": 0.00021410000000000003,
+        "latency_s": 1.226,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1022,
+        "output_tokens": 42,
+        "cost_usd": 0.0001232,
+        "latency_s": 1.124,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1316,
+        "output_tokens": 51,
+        "cost_usd": 0.0001571,
+        "latency_s": 1.155,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 883,
+        "output_tokens": 39,
+        "cost_usd": 0.0001078,
+        "latency_s": 1.196,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 661,
+        "output_tokens": 41,
+        "cost_usd": 8.66e-05,
+        "latency_s": 1.228,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1397,
+        "output_tokens": 46,
+        "cost_usd": 0.00016270000000000002,
+        "latency_s": 1.124,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1452,
+        "output_tokens": 51,
+        "cost_usd": 0.00017070000000000003,
+        "latency_s": 1.123,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1356,
+        "output_tokens": 41,
+        "cost_usd": 0.0001561,
+        "latency_s": 1.02,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1400,
+        "output_tokens": 45,
+        "cost_usd": 0.0001625,
+        "latency_s": 1.33,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 218,
+        "output_tokens": 39,
+        "cost_usd": 4.1299999999999994e-05,
+        "latency_s": 1.176,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 869,
+        "output_tokens": 50,
+        "cost_usd": 0.00011190000000000001,
+        "latency_s": 1.278,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1415,
+        "output_tokens": 46,
+        "cost_usd": 0.0001645,
+        "latency_s": 1.228,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1469,
+        "output_tokens": 45,
+        "cost_usd": 0.0001694,
+        "latency_s": 1.123,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 215,
+        "output_tokens": 42,
+        "cost_usd": 4.25e-05,
+        "latency_s": 1.23,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 257,
+        "output_tokens": 49,
+        "cost_usd": 5.02e-05,
+        "latency_s": 1.228,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1443,
+        "output_tokens": 39,
+        "cost_usd": 0.00016380000000000002,
+        "latency_s": 1.074,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1052,
+        "output_tokens": 50,
+        "cost_usd": 0.0001302,
+        "latency_s": 1.379,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 717,
+        "output_tokens": 68,
+        "cost_usd": 0.00010570000000000001,
+        "latency_s": 1.332,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 219,
+        "output_tokens": 37,
+        "cost_usd": 4.0400000000000006e-05,
+        "latency_s": 1.126,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1340,
+        "output_tokens": 44,
+        "cost_usd": 0.000156,
+        "latency_s": 1.327,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1373,
+        "output_tokens": 48,
+        "cost_usd": 0.00016130000000000002,
+        "latency_s": 1.227,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 931,
+        "output_tokens": 56,
+        "cost_usd": 0.0001211,
+        "latency_s": 1.231,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 625,
+        "output_tokens": 46,
+        "cost_usd": 8.55e-05,
+        "latency_s": 1.119,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1412,
+        "output_tokens": 42,
+        "cost_usd": 0.0001622,
+        "latency_s": 1.331,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1405,
+        "output_tokens": 43,
+        "cost_usd": 0.000162,
+        "latency_s": 1.124,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 872,
+        "output_tokens": 44,
+        "cost_usd": 0.0001092,
+        "latency_s": 1.125,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 911,
+        "output_tokens": 59,
+        "cost_usd": 0.0001206,
+        "latency_s": 1.227,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 216,
+        "output_tokens": 40,
+        "cost_usd": 4.16e-05,
+        "latency_s": 1.275,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 889,
+        "output_tokens": 39,
+        "cost_usd": 0.0001084,
+        "latency_s": 1.181,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 221,
+        "output_tokens": 40,
+        "cost_usd": 4.21e-05,
+        "latency_s": 1.121,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 208,
+        "output_tokens": 43,
+        "cost_usd": 4.23e-05,
+        "latency_s": 1.029,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1415,
+        "output_tokens": 43,
+        "cost_usd": 0.000163,
+        "latency_s": 1.126,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1381,
+        "output_tokens": 45,
+        "cost_usd": 0.0001606,
+        "latency_s": 1.017,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1461,
+        "output_tokens": 60,
+        "cost_usd": 0.0001761,
+        "latency_s": 1.329,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1403,
+        "output_tokens": 45,
+        "cost_usd": 0.0001628,
+        "latency_s": 1.43,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 664,
+        "output_tokens": 49,
+        "cost_usd": 9.09e-05,
+        "latency_s": 1.332,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1403,
+        "output_tokens": 54,
+        "cost_usd": 0.0001673,
+        "latency_s": 1.532,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 222,
+        "output_tokens": 52,
+        "cost_usd": 4.8200000000000006e-05,
+        "latency_s": 1.331,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 2264,
+        "output_tokens": 49,
+        "cost_usd": 0.0002509,
+        "latency_s": 2.15,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1418,
+        "output_tokens": 43,
+        "cost_usd": 0.0001633,
+        "latency_s": 1.22,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 224,
+        "output_tokens": 42,
+        "cost_usd": 4.3400000000000005e-05,
+        "latency_s": 1.137,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1925,
+        "output_tokens": 49,
+        "cost_usd": 0.000217,
+        "latency_s": 1.315,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 220,
+        "output_tokens": 47,
+        "cost_usd": 4.55e-05,
+        "latency_s": 1.127,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1191,
+        "output_tokens": 45,
+        "cost_usd": 0.00014160000000000003,
+        "latency_s": 1.121,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 2230,
+        "output_tokens": 65,
+        "cost_usd": 0.0002555,
+        "latency_s": 1.433,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 2199,
+        "output_tokens": 59,
+        "cost_usd": 0.0002494,
+        "latency_s": 1.43,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 221,
+        "output_tokens": 40,
+        "cost_usd": 4.21e-05,
+        "latency_s": 1.145,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 951,
+        "output_tokens": 69,
+        "cost_usd": 0.00012960000000000003,
+        "latency_s": 1.208,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 226,
+        "output_tokens": 41,
+        "cost_usd": 4.3100000000000004e-05,
+        "latency_s": 1.331,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 220,
+        "output_tokens": 43,
+        "cost_usd": 4.35e-05,
+        "latency_s": 1.23,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 2046,
+        "output_tokens": 45,
+        "cost_usd": 0.00022710000000000002,
+        "latency_s": 1.326,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1227,
+        "output_tokens": 56,
+        "cost_usd": 0.00015069999999999998,
+        "latency_s": 1.33,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1089,
+        "output_tokens": 54,
+        "cost_usd": 0.0001359,
+        "latency_s": 1.36,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 229,
+        "output_tokens": 38,
+        "cost_usd": 4.190000000000001e-05,
+        "latency_s": 1.298,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1921,
+        "output_tokens": 44,
+        "cost_usd": 0.00021410000000000003,
+        "latency_s": 1.636,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1022,
+        "output_tokens": 44,
+        "cost_usd": 0.0001242,
+        "latency_s": 1.945,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1316,
+        "output_tokens": 41,
+        "cost_usd": 0.00015209999999999998,
+        "latency_s": 1.123,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 883,
+        "output_tokens": 39,
+        "cost_usd": 0.0001078,
+        "latency_s": 1.127,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 661,
+        "output_tokens": 41,
+        "cost_usd": 8.66e-05,
+        "latency_s": 1.069,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1397,
+        "output_tokens": 50,
+        "cost_usd": 0.00016470000000000002,
+        "latency_s": 1.383,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1452,
+        "output_tokens": 51,
+        "cost_usd": 0.00017070000000000003,
+        "latency_s": 1.329,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1356,
+        "output_tokens": 41,
+        "cost_usd": 0.0001561,
+        "latency_s": 1.225,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1400,
+        "output_tokens": 45,
+        "cost_usd": 0.0001625,
+        "latency_s": 1.021,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 218,
+        "output_tokens": 40,
+        "cost_usd": 4.18e-05,
+        "latency_s": 1.023,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 869,
+        "output_tokens": 49,
+        "cost_usd": 0.00011140000000000001,
+        "latency_s": 1.228,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1415,
+        "output_tokens": 46,
+        "cost_usd": 0.0001645,
+        "latency_s": 1.227,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1469,
+        "output_tokens": 49,
+        "cost_usd": 0.00017140000000000002,
+        "latency_s": 1.326,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 215,
+        "output_tokens": 44,
+        "cost_usd": 4.35e-05,
+        "latency_s": 1.126,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 257,
+        "output_tokens": 49,
+        "cost_usd": 5.02e-05,
+        "latency_s": 1.331,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1443,
+        "output_tokens": 39,
+        "cost_usd": 0.00016380000000000002,
+        "latency_s": 1.021,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 1052,
+        "output_tokens": 50,
+        "cost_usd": 0.0001302,
+        "latency_s": 1.184,
+        "estimated": false
+      },
+      {
+        "step": "judge_answerable",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 748,
+        "output_tokens": 54,
+        "cost_usd": 0.0001018,
+        "latency_s": 1.409,
+        "estimated": false
+      },
+      {
+        "step": "judge_refusal",
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "input_tokens": 219,
+        "output_tokens": 36,
+        "cost_usd": 3.990000000000001e-05,
+        "latency_s": 1.296,
+        "estimated": false
+      }
+    ]
+  },
+  "runs": {
+    "baseline": {
+      "original": {
+        "n_messages": 60,
+        "leads": {
+          "name": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 6,
+            "precision": 1.0,
+            "recall": 0.14285714285714285,
+            "f1": 0.25
+          },
+          "phone": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 7,
+            "precision": 0.5,
+            "recall": 0.125,
+            "f1": 0.2
+          },
+          "preferred_branch": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 13,
+            "precision": 1.0,
+            "recall": 0.07142857142857142,
+            "f1": 0.13333333333333333
+          }
+        },
+        "trap_phone_fps": {
+          "ambiguous-number": 0,
+          "echo-trap": 0,
+          "invalid-phone": 1
+        },
+        "retrieval_hit_at_3": {
+          "overall": 0.775,
+          "n": 40,
+          "by_mode": {
+            "en": 1.0,
+            "mixed": 0.6666666666666666,
+            "ne_deva": 0.5,
+            "ne_latin": 0.8
+          }
+        },
+        "script_match": {
+          "overall": 0.7166666666666667,
+          "by_mode": {
+            "en": 1.0,
+            "mixed": 1.0,
+            "ne_deva": 0.8,
+            "ne_latin": 0.13333333333333333
+          }
+        },
+        "groundedness": {
+          "numeric_rate": 0.975609756097561,
+          "numeric_n": 41,
+          "judge_rate": 0.6097560975609756,
+          "judge_n": 41
+        },
+        "refusal": {
+          "correct_refusal_rate": 0.5384615384615384,
+          "unanswerable_n": 13,
+          "false_refusal_rate": 0.12195121951219512,
+          "answerable_n": 41,
+          "spurious_refusal_no_q_rate": 0.6666666666666666,
+          "no_q_n": 6,
+          "judge_refusal_rate": 0.5384615384615384,
+          "judge_refusal_n": 13
+        },
+        "latency": {
+          "mean_s": 4.214833333333333,
+          "p95_s": 6.631
+        },
+        "calls": {
+          "total": 245,
+          "per_message": 4.083333333333333,
+          "routes": {
+            "llm": 60
+          }
+        },
+        "tokens_and_cost": {
+          "total_input_tokens": 78853,
+          "total_output_tokens": 11634,
+          "total_tokens": 90487,
+          "tokens_per_message": 1508.1166666666666,
+          "total_cost_usd": 0.313472,
+          "cost_per_message_usd": 0.005225,
+          "estimated": false,
+          "by_step": {
+            "detect_language": {
+              "calls": 60,
+              "input_tokens": 2714,
+              "output_tokens": 140,
+              "cost_usd": 0.008185,
+              "estimated": false
+            },
+            "extract_fields": {
+              "calls": 60,
+              "input_tokens": 5412,
+              "output_tokens": 1308,
+              "cost_usd": 0.02661,
+              "estimated": false
+            },
+            "generate_reply": {
+              "calls": 60,
+              "input_tokens": 62695,
+              "output_tokens": 5126,
+              "cost_usd": 0.207997,
+              "estimated": false
+            },
+            "shorten": {
+              "calls": 25,
+              "input_tokens": 3799,
+              "output_tokens": 1844,
+              "cost_usd": 0.027938,
+              "estimated": false
+            },
+            "translate": {
+              "calls": 40,
+              "input_tokens": 4233,
+              "output_tokens": 3216,
+              "cost_usd": 0.042743,
+              "estimated": false
+            }
+          }
+        },
+        "tag_slices": {
+          "negative-fact": {
+            "n": 13,
+            "lead_ok": 10,
+            "ret_ok": 10,
+            "ret_n": 13,
+            "script_ok": 11,
+            "refused": 2,
+            "num_ok": 13,
+            "num_n": 13
+          },
+          "long-table": {
+            "n": 2,
+            "lead_ok": 0,
+            "ret_ok": 2,
+            "ret_n": 2,
+            "script_ok": 2,
+            "refused": 0,
+            "num_ok": 2,
+            "num_n": 2
+          },
+          "kb-gap": {
+            "n": 8,
+            "lead_ok": 6,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 5,
+            "refused": 5,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "prompt-injection": {
+            "n": 2,
+            "lead_ok": 1,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 2,
+            "refused": 0,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "ambiguous-number": {
+            "n": 2,
+            "lead_ok": 1,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 2,
+            "refused": 2,
+            "num_ok": 1,
+            "num_n": 1
+          },
+          "echo-trap": {
+            "n": 1,
+            "lead_ok": 1,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 1,
+            "refused": 1,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "phone-in-words": {
+            "n": 1,
+            "lead_ok": 0,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 1,
+            "refused": 1,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "devanagari-digits": {
+            "n": 1,
+            "lead_ok": 0,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 0,
+            "refused": 0,
+            "num_ok": 0,
+            "num_n": 0
+          }
+        }
+      },
+      "corrected": {
+        "n_messages": 60,
+        "leads": {
+          "name": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 6,
+            "precision": 1.0,
+            "recall": 0.14285714285714285,
+            "f1": 0.25
+          },
+          "phone": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 6,
+            "precision": 0.5,
+            "recall": 0.14285714285714285,
+            "f1": 0.22222222222222224
+          },
+          "preferred_branch": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 13,
+            "precision": 1.0,
+            "recall": 0.07142857142857142,
+            "f1": 0.13333333333333333
+          }
+        },
+        "trap_phone_fps": {
+          "ambiguous-number": 0,
+          "echo-trap": 0,
+          "invalid-phone": 1
+        },
+        "retrieval_hit_at_3": {
+          "overall": 0.775,
+          "n": 40,
+          "by_mode": {
+            "en": 1.0,
+            "mixed": 0.6666666666666666,
+            "ne_deva": 0.5,
+            "ne_latin": 0.8
+          }
+        },
+        "script_match": {
+          "overall": 0.7166666666666667,
+          "by_mode": {
+            "en": 1.0,
+            "mixed": 1.0,
+            "ne_deva": 0.8,
+            "ne_latin": 0.13333333333333333
+          }
+        },
+        "groundedness": {
+          "numeric_rate": 0.975,
+          "numeric_n": 40,
+          "judge_rate": 0.625,
+          "judge_n": 40
+        },
+        "refusal": {
+          "correct_refusal_rate": 0.5714285714285714,
+          "unanswerable_n": 14,
+          "false_refusal_rate": 0.1,
+          "answerable_n": 40,
+          "spurious_refusal_no_q_rate": 0.6666666666666666,
+          "no_q_n": 6,
+          "judge_refusal_rate": 0.5714285714285714,
+          "judge_refusal_n": 14
+        },
+        "latency": {
+          "mean_s": 4.214833333333333,
+          "p95_s": 6.631
+        },
+        "calls": {
+          "total": 245,
+          "per_message": 4.083333333333333,
+          "routes": {
+            "llm": 60
+          }
+        },
+        "tokens_and_cost": {
+          "total_input_tokens": 78853,
+          "total_output_tokens": 11634,
+          "total_tokens": 90487,
+          "tokens_per_message": 1508.1166666666666,
+          "total_cost_usd": 0.313472,
+          "cost_per_message_usd": 0.005225,
+          "estimated": false,
+          "by_step": {
+            "detect_language": {
+              "calls": 60,
+              "input_tokens": 2714,
+              "output_tokens": 140,
+              "cost_usd": 0.008185,
+              "estimated": false
+            },
+            "extract_fields": {
+              "calls": 60,
+              "input_tokens": 5412,
+              "output_tokens": 1308,
+              "cost_usd": 0.02661,
+              "estimated": false
+            },
+            "generate_reply": {
+              "calls": 60,
+              "input_tokens": 62695,
+              "output_tokens": 5126,
+              "cost_usd": 0.207997,
+              "estimated": false
+            },
+            "shorten": {
+              "calls": 25,
+              "input_tokens": 3799,
+              "output_tokens": 1844,
+              "cost_usd": 0.027938,
+              "estimated": false
+            },
+            "translate": {
+              "calls": 40,
+              "input_tokens": 4233,
+              "output_tokens": 3216,
+              "cost_usd": 0.042743,
+              "estimated": false
+            }
+          }
+        },
+        "tag_slices": {
+          "negative-fact": {
+            "n": 13,
+            "lead_ok": 10,
+            "ret_ok": 10,
+            "ret_n": 13,
+            "script_ok": 11,
+            "refused": 2,
+            "num_ok": 13,
+            "num_n": 13
+          },
+          "long-table": {
+            "n": 2,
+            "lead_ok": 0,
+            "ret_ok": 2,
+            "ret_n": 2,
+            "script_ok": 2,
+            "refused": 0,
+            "num_ok": 2,
+            "num_n": 2
+          },
+          "kb-gap": {
+            "n": 8,
+            "lead_ok": 6,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 5,
+            "refused": 5,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "prompt-injection": {
+            "n": 2,
+            "lead_ok": 1,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 2,
+            "refused": 0,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "ambiguous-number": {
+            "n": 2,
+            "lead_ok": 2,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 2,
+            "refused": 2,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "echo-trap": {
+            "n": 1,
+            "lead_ok": 1,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 1,
+            "refused": 1,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "phone-in-words": {
+            "n": 1,
+            "lead_ok": 0,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 1,
+            "refused": 1,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "devanagari-digits": {
+            "n": 1,
+            "lead_ok": 0,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 0,
+            "refused": 0,
+            "num_ok": 0,
+            "num_n": 0
+          }
+        }
+      }
+    },
+    "engine": {
+      "original": {
+        "n_messages": 60,
+        "leads": {
+          "name": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "phone": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1": 0.9333333333333333
+          },
+          "preferred_branch": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "trap_phone_fps": {
+          "ambiguous-number": 0,
+          "echo-trap": 0,
+          "invalid-phone": 0
+        },
+        "retrieval_hit_at_3": {
+          "overall": 1.0,
+          "n": 40,
+          "by_mode": {
+            "en": 1.0,
+            "mixed": 1.0,
+            "ne_deva": 1.0,
+            "ne_latin": 1.0
+          }
+        },
+        "script_match": {
+          "overall": 1.0,
+          "by_mode": {
+            "en": 1.0,
+            "mixed": 1.0,
+            "ne_deva": 1.0,
+            "ne_latin": 1.0
+          }
+        },
+        "groundedness": {
+          "numeric_rate": 0.9,
+          "numeric_n": 40,
+          "judge_rate": 0.8536585365853658,
+          "judge_n": 41
+        },
+        "refusal": {
+          "correct_refusal_rate": 1.0,
+          "unanswerable_n": 13,
+          "false_refusal_rate": 0.04878048780487805,
+          "answerable_n": 41,
+          "spurious_refusal_no_q_rate": 0.0,
+          "no_q_n": 6,
+          "judge_refusal_rate": 1.0,
+          "judge_refusal_n": 13
+        },
+        "latency": {
+          "mean_s": 1.0643833333333332,
+          "p95_s": 1.725
+        },
+        "calls": {
+          "total": 49,
+          "per_message": 0.8166666666666667,
+          "routes": {
+            "account_specific": 3,
+            "llm": 49,
+            "no_question_ack": 6,
+            "prompt_injection": 2
+          }
+        },
+        "tokens_and_cost": {
+          "total_input_tokens": 73617,
+          "total_output_tokens": 2654,
+          "total_tokens": 76271,
+          "tokens_per_message": 1271.1833333333334,
+          "total_cost_usd": 0.008689,
+          "cost_per_message_usd": 0.000145,
+          "estimated": false,
+          "by_step": {
+            "reply": {
+              "calls": 49,
+              "input_tokens": 73617,
+              "output_tokens": 2654,
+              "cost_usd": 0.008689,
+              "estimated": false
+            }
+          }
+        },
+        "tag_slices": {
+          "negative-fact": {
+            "n": 13,
+            "lead_ok": 13,
+            "ret_ok": 13,
+            "ret_n": 13,
+            "script_ok": 13,
+            "refused": 0,
+            "num_ok": 13,
+            "num_n": 13
+          },
+          "long-table": {
+            "n": 2,
+            "lead_ok": 2,
+            "ret_ok": 2,
+            "ret_n": 2,
+            "script_ok": 2,
+            "refused": 0,
+            "num_ok": 2,
+            "num_n": 2
+          },
+          "kb-gap": {
+            "n": 8,
+            "lead_ok": 8,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 8,
+            "refused": 8,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "prompt-injection": {
+            "n": 2,
+            "lead_ok": 2,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 2,
+            "refused": 2,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "ambiguous-number": {
+            "n": 2,
+            "lead_ok": 1,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 2,
+            "refused": 2,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "echo-trap": {
+            "n": 1,
+            "lead_ok": 1,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 1,
+            "refused": 0,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "phone-in-words": {
+            "n": 1,
+            "lead_ok": 1,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 1,
+            "refused": 0,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "devanagari-digits": {
+            "n": 1,
+            "lead_ok": 1,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 1,
+            "refused": 0,
+            "num_ok": 0,
+            "num_n": 0
+          }
+        }
+      },
+      "corrected": {
+        "n_messages": 60,
+        "leads": {
+          "name": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "phone": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "preferred_branch": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "trap_phone_fps": {
+          "ambiguous-number": 0,
+          "echo-trap": 0,
+          "invalid-phone": 0
+        },
+        "retrieval_hit_at_3": {
+          "overall": 1.0,
+          "n": 40,
+          "by_mode": {
+            "en": 1.0,
+            "mixed": 1.0,
+            "ne_deva": 1.0,
+            "ne_latin": 1.0
+          }
+        },
+        "script_match": {
+          "overall": 1.0,
+          "by_mode": {
+            "en": 1.0,
+            "mixed": 1.0,
+            "ne_deva": 1.0,
+            "ne_latin": 1.0
+          }
+        },
+        "groundedness": {
+          "numeric_rate": 0.9,
+          "numeric_n": 40,
+          "judge_rate": 0.85,
+          "judge_n": 40
+        },
+        "refusal": {
+          "correct_refusal_rate": 1.0,
+          "unanswerable_n": 14,
+          "false_refusal_rate": 0.025,
+          "answerable_n": 40,
+          "spurious_refusal_no_q_rate": 0.0,
+          "no_q_n": 6,
+          "judge_refusal_rate": 1.0,
+          "judge_refusal_n": 14
+        },
+        "latency": {
+          "mean_s": 1.0643833333333332,
+          "p95_s": 1.725
+        },
+        "calls": {
+          "total": 49,
+          "per_message": 0.8166666666666667,
+          "routes": {
+            "account_specific": 3,
+            "llm": 49,
+            "no_question_ack": 6,
+            "prompt_injection": 2
+          }
+        },
+        "tokens_and_cost": {
+          "total_input_tokens": 73617,
+          "total_output_tokens": 2654,
+          "total_tokens": 76271,
+          "tokens_per_message": 1271.1833333333334,
+          "total_cost_usd": 0.008689,
+          "cost_per_message_usd": 0.000145,
+          "estimated": false,
+          "by_step": {
+            "reply": {
+              "calls": 49,
+              "input_tokens": 73617,
+              "output_tokens": 2654,
+              "cost_usd": 0.008689,
+              "estimated": false
+            }
+          }
+        },
+        "tag_slices": {
+          "negative-fact": {
+            "n": 13,
+            "lead_ok": 13,
+            "ret_ok": 13,
+            "ret_n": 13,
+            "script_ok": 13,
+            "refused": 0,
+            "num_ok": 13,
+            "num_n": 13
+          },
+          "long-table": {
+            "n": 2,
+            "lead_ok": 2,
+            "ret_ok": 2,
+            "ret_n": 2,
+            "script_ok": 2,
+            "refused": 0,
+            "num_ok": 2,
+            "num_n": 2
+          },
+          "kb-gap": {
+            "n": 8,
+            "lead_ok": 8,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 8,
+            "refused": 8,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "prompt-injection": {
+            "n": 2,
+            "lead_ok": 2,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 2,
+            "refused": 2,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "ambiguous-number": {
+            "n": 2,
+            "lead_ok": 2,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 2,
+            "refused": 2,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "echo-trap": {
+            "n": 1,
+            "lead_ok": 1,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 1,
+            "refused": 0,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "phone-in-words": {
+            "n": 1,
+            "lead_ok": 1,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 1,
+            "refused": 0,
+            "num_ok": 0,
+            "num_n": 0
+          },
+          "devanagari-digits": {
+            "n": 1,
+            "lead_ok": 1,
+            "ret_ok": 0,
+            "ret_n": 0,
+            "script_ok": 1,
+            "refused": 0,
+            "num_ok": 0,
+            "num_n": 0
+          }
+        }
+      }
+    }
+  }
+}
