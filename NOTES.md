@@ -61,22 +61,39 @@ Customer message + history
 
 ## 4. What I Deliberately Did Not Use a Model For (and the Numbers)
 
-1. **Script & style detection (`pulse/textnorm.py`) → 0 calls (was 60).** Devanagari/Latin character counts plus Romanized-Nepali markers (`cha`, `kati`, `milcha`, `khulcha`) achieve **100.0% script match** across all 60 messages (`en`, `ne_deva`, `ne_latin`, `mixed`).
-2. **Translation & shortening → 0 calls (was 40 + 25 = 65).** Folding target script and a 320-char budget into the single `reply` prompt saved $0.0706 in the baseline run alone and eliminated baseline's `ne_latin` translation failures (13.3% → 100%).
-3. **Lead extraction (`pulse/leads.py`) → 0 calls (was 60 at `temperature=0.7`).** Customer-turns-only parsing prevents `c040` bot-echo traps. Phone extraction transliterates `०-९`, parses Nepali number words (`c050`), strips separators/`+977`, enforces `97`/`98` mobile and `01` landline rules, and rejects ID contexts (`Order id`, `PF-`) and business numbers. Branch extraction uses phonetic keys + Nepali case-suffix stripping (`-मा`, `-ma`). Result: **100% P / 100% R** across all three fields (vs. baseline's 13–25% F1 when `gpt-4o` wrapped JSON in fences or accepted invalid `1234567890`). A guarded `name` fallback in the `reply` JSON only triggers when regex returns `None` and the first token appears verbatim in the customer message.
-4. **Retrieval (`pulse/retrieval.py`) → 0 calls.** The 25 KB files are small (max ~3.1 KB), so 800-char slicing only broke tables (`04-membership-pricing.md`). I index **whole documents** grouped into **EN/NE twin families** (passing canonical EN + adding NE twin for `ne_deva`), scored by BM25 over cross-script phonetic keys (`खुल्छ`/`khulcha`/`khulchha` → `kulc`), a bilingual concept lexicon (`aaitabar` → `#sunday`/`#weekday`), and H1 title boosting. Startup indexing takes **29.5 ms, 0 API calls** (rebuilt only on `kb/` edits). Ablation (`results/retrieval_ablation.md`): raw words **70.0%** eval Hit@3 (59.4% held-out) → +phonetic **77.5%** (71.9%) → +lexicon + title boost **100.0% (0.875 MRR)** and **100.0% (0.880 MRR)** on the 32-query held-out set (`evals/retrieval_heldout.jsonl`).
-5. **Fast-path routing (`pulse/engine.py`) → 0 calls on 11/60 messages.** Regex guards resolve prompt injections (`c013`, `c060`), personal account/billing lookups (`c009`, `c030`, `c032`), and no-question lead/thanks turns (`c010`, `c022`, `c040`, `c043`, `c050`, `c057`), lowering calls from **1.00 → 0.82/msg** with **0%** false refusals on fast-paths.
+| Step (Module) | Baseline Calls | My Calls | Deterministic Mechanism | Measured Result |
+|---|---:|---:|---|---|
+| **Script / style detection** (`pulse/textnorm.py`) | 60 | **0** | Devanagari/Latin counts + Roman-Nepali marker words | **100.0%** script match (`en`, `ne_deva`, `ne_latin`, `mixed`) |
+| **Translation & shortening** (`pulse/engine.py`) | 65 *(40+25)* | **0** | Target script + 320-char budget inside single `reply` prompt | Saved **$0.0706** & lifted `ne_latin` script **13.3% → 100%** |
+| **Lead capture** (`pulse/leads.py`) | 60 *(T=0.7)* | **0** | Customer-only parsing; `०-९` & Nepali word-digits; `+977`/`01` rules; ID/business-number rejection; suffix-stripped branch keys; regex names *(+ guarded LLM name fallback)* | **100% P / 100% R** on all 3 fields; **0** trap FPs vs. baseline `13–25%` F1 & `c060` FP |
+| **KB retrieval** (`pulse/retrieval.py`) | 0 *(naive)* | **0** | Whole-doc EN/NE twin families (keeps tables intact) + BM25 over cross-script phonetic keys + bilingual concepts + H1 boost | **100.0% Hit@3** on eval (40q, **0.875 MRR**) & held-out (32q, **0.880 MRR**); **29.5 ms** index |
+| **Fast-path routing & grounding** (`pulse/engine.py`, `grounding.py`) | 0 | **0** *(11 turns)* | Regex guards for prompt injections (`c013`,`c060`), account lookups (`c009`,`c030`,`c032`), & no-question acks (6 turns); numeric/time guard | Avg calls **1.00 → 0.82/msg**; **0%** spurious/fast-path false refusals |
+
+*Retrieval ablation (`results/retrieval_ablation.md`, Hit@3)*: Raw words **70.0%** eval / **59.4%** held-out → +Phonetic keys **77.5%** / **71.9%** → +Concept lexicon & H1 boost **100.0%** / **100.0%**.
 
 ---
 
 ## 5. Flaws Found in the Labelled Data (`results/label_audit.md`)
 
-Running `python -m evals.audit_labels` against `kb/` and `business_profile.json` caught **4 label errors** (applied in `evals/label_corrections.json`; `conversations.jsonl` stays untouched and `eval.py` reports both scores):
-- **`c009` (`phone`)**: `"Order id 7781920334..."` is an order ID and fails the `97`/`98`/`01` rule; corrected to `null`.
-- **`c030` (`kb_answerable`)**: Account-expiry query (`PF-20481`) labelled `true` with `kb_doc_ids: []` and an invented `"42 days remaining"`; corrected to `false`.
-- **`c041` (`reference_answer`)**: Quotes monthly Plus as **NPR 4,500**; `04-membership-pricing.md` and `05-mulya-suchi-ne.md` both state **NPR 5,200** (caught strictly because `4,500 = 3,500 + 1,000`).
-- **`c059` (`reference_answer`)**: Claims branches close for **5 days** of Dashain; `03-opening-hours.md` says only the **first day** (and notably `03-opening-hours.md` itself conflicts culturally by saying *"first day of Dashain (Ghatasthapana is a normal day)"*, while `06-samaya-ne.md` omits holidays).
-- *Also noted*: `c016` omits `04-membership-pricing.md` from `kb_doc_ids`; `business_profile.json` says `Sun-Fri` escalation hours while `25-contact.md` says `Mon-Fri` landline; `README.md` says 10-digit phones while `business_profile.json` allows 9-digit `01` landlines.
+**How I found them** — I wrote a zero-cost mechanical audit (`python -m evals.audit_labels`) checking all 60 rows of `conversations.jsonl` against `kb/` and `business_profile.json`:
+- Validated every labelled phone against the tenant's `97`/`98` mobile and `01` landline regexes.
+- Flagged `kb_answerable: true` items whose `kb_doc_ids` list was empty.
+- Verified every number and number-word in `reference_answer` against its gold KB docs in strict (`derived_ok=False`) and arithmetic (`derived_ok=True`) modes via `pulse/grounding.py`.
+
+**What I found (4 deliberate/factual errors)**:
+
+| ID | Field | Problem in `conversations.jsonl` | Ground Truth in `kb/` & Profile | Corrected Value |
+|---|---|---|---|---|
+| `c009` | `phone` | Labels `"Order id 7781920334..."` as a phone | Order ID; violates `97`/`98`/`01` phone rule | `null` |
+| `c030` | `kb_answerable` | Marked `true` (*"42 days left"* on `PF-20481`), `kb_doc_ids: []` | Account-specific status is absent from `kb/` | `false` (`ref: null`) |
+| `c041` | `reference_answer` | Quotes monthly Plus as **NPR 4,500** (`3,500+1,000`) | `04-membership-pricing.md` & `05-mulya-suchi-ne.md` say **NPR 5,200** | **NPR 5,200** |
+| `c059` | `reference_answer` | Claims branches close all **5 days** of Dashain | `03-opening-hours.md` says **first day** only *(and conflicts culturally with "Ghatasthapana is normal"; `06-samaya-ne.md` omits holidays)* | First day only |
+
+*Minor inconsistencies also logged*: `c016`'s `kb_doc_ids` omits `04-membership-pricing.md` (source of the NPR 1,000 fee); `business_profile.json` lists `Sun–Fri` escalation hours while `25-contact.md` says `Mon–Fri`; `README.md` mentions 10-digit phones while `business_profile.json` allows 9-digit `01` landlines.
+
+**What I did about it**:
+- Kept `conversations.jsonl` **untouched** so the benchmark remains reproducible, and recorded all 4 fixes in `evals/label_corrections.json`.
+- Built `eval.py` to score and print **both original and corrected labels** side-by-side (e.g., engine phone F1 is `93.3%` original due to `c009` → `100.0%` corrected; false-refusal is `4.9%` original due to `c030` → `2.5%` corrected).
 
 ---
 
