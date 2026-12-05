@@ -1,4 +1,4 @@
-# Pulse Fitness Nepal — Engineering Notes
+# Pulse Fitness Nepal: Engineering Notes
 
 ## 1. How to Run
 
@@ -16,7 +16,7 @@ Supporting checks: `pytest -v`, `python -m evals.audit_labels`, `python -m evals
 
 ## 2. Architecture & Pipeline Design
 
-Instead of the baseline's 4–5 unattributed `gpt-4o` calls per turn (extraction, reply, language detection, translation, and shortening), I moved every deterministic task out of the LLM and collapsed generation into **at most one structured JSON call**:
+Instead of the baseline's 4-5 unattributed `gpt-4o` calls per turn (extraction, reply, language detection, translation, and shortening), I moved every deterministic task out of the LLM and collapsed generation into **at most one structured JSON call**:
 
 ```
 Customer message + history
@@ -65,7 +65,7 @@ Customer message + history
 |---|---:|---:|---|---|
 | **Script / style detection** (`pulse/textnorm.py`) | 60 | **0** | Devanagari/Latin counts + Roman-Nepali marker words | **100.0%** script match (`en`, `ne_deva`, `ne_latin`, `mixed`) |
 | **Translation & shortening** (`pulse/engine.py`) | 65 *(40+25)* | **0** | Target script + 320-char budget inside single `reply` prompt | Saved **$0.0706** & lifted `ne_latin` script **13.3% → 100%** |
-| **Lead capture** (`pulse/leads.py`) | 60 *(T=0.7)* | **0** | Customer-only parsing; `०-९` & Nepali word-digits; `+977`/`01` rules; ID/business-number rejection; suffix-stripped branch keys; regex names *(+ guarded LLM name fallback)* | **100% P / 100% R** on all 3 fields; **0** trap FPs vs. baseline `13–25%` F1 & `c060` FP |
+| **Lead capture** (`pulse/leads.py`) | 60 *(T=0.7)* | **0** | Customer-only parsing; `०-९` & Nepali word-digits; `+977`/`01` rules; ID/business-number rejection; suffix-stripped branch keys; regex names *(+ guarded LLM name fallback)* | **100% P / 100% R** on all 3 fields; **0** trap FPs vs. baseline `13-25%` F1 & `c060` FP |
 | **KB retrieval** (`pulse/retrieval.py`) | 0 *(naive)* | **0** | Whole-doc EN/NE twin families (keeps tables intact) + BM25 over cross-script phonetic keys + bilingual concepts + H1 boost | **100.0% Hit@3** on eval (40q, **0.875 MRR**) & held-out (32q, **0.880 MRR**); **29.5 ms** index |
 | **Fast-path routing & grounding** (`pulse/engine.py`, `grounding.py`) | 0 | **0** *(11 turns)* | Regex guards for prompt injections (`c013`,`c060`), account lookups (`c009`,`c030`,`c032`), & no-question acks (6 turns); numeric/time guard | Avg calls **1.00 → 0.82/msg**; **0%** spurious/fast-path false refusals |
 
@@ -89,7 +89,7 @@ Customer message + history
 | `c041` | `reference_answer` | Quotes monthly Plus as **NPR 4,500** (`3,500+1,000`) | `04-membership-pricing.md` & `05-mulya-suchi-ne.md` say **NPR 5,200** | **NPR 5,200** |
 | `c059` | `reference_answer` | Claims branches close all **5 days** of Dashain | `03-opening-hours.md` says **first day** only *(and conflicts culturally with "Ghatasthapana is normal"; `06-samaya-ne.md` omits holidays)* | First day only |
 
-*Minor inconsistencies also logged*: `c016`'s `kb_doc_ids` omits `04-membership-pricing.md` (source of the NPR 1,000 fee); `business_profile.json` lists `Sun–Fri` escalation hours while `25-contact.md` says `Mon–Fri`; `README.md` mentions 10-digit phones while `business_profile.json` allows 9-digit `01` landlines.
+*Minor inconsistencies also logged*: `c016`'s `kb_doc_ids` omits `04-membership-pricing.md` (source of the NPR 1,000 fee); `business_profile.json` lists `Sun-Fri` escalation hours while `25-contact.md` says `Mon-Fri`; `README.md` mentions 10-digit phones while `business_profile.json` allows 9-digit `01` landlines.
 
 **What I did about it**:
 - Kept `conversations.jsonl` **untouched** so the benchmark remains reproducible, and recorded all 4 fixes in `evals/label_corrections.json`.
