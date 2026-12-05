@@ -1,7 +1,8 @@
-# The baseline needs one of these two SDKs, depending on which provider you use.
-# Install the one you need; both is fine.
+# Provider SDKs (OpenAI, Anthropic, Google Gemini)
 openai>=1.40.0
 anthropic>=0.40.0
+google-genai>=1.0.0
+python-dotenv>=1.0.0
 
-# Nothing else is required to run baseline.py. Add whatever your solution needs
-# (retrieval, embeddings, test runner, etc.) and pin it here.
+# Test runner
+pytest>=8.0.0
